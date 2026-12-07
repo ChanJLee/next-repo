@@ -1,356 +1,356 @@
 {
-  "asOf": "2026-11-30",
-  "builtAt": "2026-11-30T19:36:19.686Z",
+  "asOf": "2026-12-07",
+  "builtAt": "2026-12-07T20:00:42.824Z",
   "factor": "value+momentum (z(B/M)+z(12-1 mom))",
   "universeSize": 49,
   "stats": {
-    "bmMean": 0.2309,
-    "bmStd": 0.2311,
-    "momMean": 0.1684,
-    "momStd": 0.3812
+    "bmMean": 0.237,
+    "bmStd": 0.2374,
+    "momMean": 0.0883,
+    "momStd": 0.2474
   },
   "items": [
     {
-      "ticker": "LOW",
-      "bm": -0.048,
-      "mom": -0.1421,
-      "composite": -2.0215,
+      "ticker": "AVGO",
+      "bm": 0.0169,
+      "mom": -0.2349,
+      "composite": -2.2333,
       "percentile": 0
+    },
+    {
+      "ticker": "ORCL",
+      "bm": 0.2378,
+      "mom": -0.4627,
+      "composite": -2.2239,
+      "percentile": 2
+    },
+    {
+      "ticker": "TSLA",
+      "bm": 0.0616,
+      "mom": -0.2439,
+      "composite": -2.0814,
+      "percentile": 4
+    },
+    {
+      "ticker": "LOW",
+      "bm": -0.0483,
+      "mom": -0.0769,
+      "composite": -1.8694,
+      "percentile": 6
+    },
+    {
+      "ticker": "ADBE",
+      "bm": 0.1398,
+      "mom": -0.2503,
+      "composite": -1.7784,
+      "percentile": 8
     },
     {
       "ticker": "MCD",
       "bm": -0.0017,
-      "mom": -0.1761,
-      "composite": -1.9107,
-      "percentile": 2
-    },
-    {
-      "ticker": "AVGO",
-      "bm": 0.0159,
-      "mom": -0.1322,
-      "composite": -1.7192,
-      "percentile": 4
-    },
-    {
-      "ticker": "ADBE",
-      "bm": 0.1323,
-      "mom": -0.2186,
-      "composite": -1.4418,
-      "percentile": 6
-    },
-    {
-      "ticker": "BA",
-      "bm": 0.0482,
-      "mom": -0.0763,
-      "composite": -1.4328,
-      "percentile": 8
-    },
-    {
-      "ticker": "HD",
-      "bm": 0.0505,
-      "mom": -0.0745,
-      "composite": -1.4178,
+      "mom": -0.0989,
+      "composite": -1.7619,
       "percentile": 10
     },
     {
-      "ticker": "ORCL",
-      "bm": 0.1991,
-      "mom": -0.3191,
-      "composite": -1.4163,
+      "ticker": "BA",
+      "bm": 0.0503,
+      "mom": -0.1455,
+      "composite": -1.7315,
       "percentile": 13
     },
     {
-      "ticker": "TSLA",
-      "bm": 0.0547,
-      "mom": -0.0546,
-      "composite": -1.3474,
+      "ticker": "QCOM",
+      "bm": 0.0295,
+      "mom": -0.1009,
+      "composite": -1.6388,
       "percentile": 15
     },
     {
-      "ticker": "PEP",
-      "bm": 0.1151,
-      "mom": -0.0959,
-      "composite": -1.1946,
+      "ticker": "IBM",
+      "bm": 0.1404,
+      "mom": -0.1977,
+      "composite": -1.5626,
       "percentile": 17
     },
     {
-      "ticker": "IBM",
-      "bm": 0.1529,
-      "mom": -0.1482,
-      "composite": -1.1682,
+      "ticker": "HD",
+      "bm": 0.0514,
+      "mom": -0.0035,
+      "composite": -1.1526,
       "percentile": 19
     },
     {
-      "ticker": "MMM",
-      "bm": 0.0422,
-      "mom": 0.0384,
-      "composite": -1.1576,
+      "ticker": "AXP",
+      "bm": 0.1729,
+      "mom": -0.1244,
+      "composite": -1.13,
       "percentile": 21
+    },
+    {
+      "ticker": "NVDA",
+      "bm": 0.0735,
+      "mom": -0.0097,
+      "composite": -1.0848,
+      "percentile": 23
+    },
+    {
+      "ticker": "GOOGL",
+      "bm": 0.1912,
+      "mom": -0.1104,
+      "composite": -0.9959,
+      "percentile": 25
+    },
+    {
+      "ticker": "PEP",
+      "bm": 0.1184,
+      "mom": -0.0286,
+      "composite": -0.972,
+      "percentile": 27
     },
     {
       "ticker": "GE",
       "bm": 0.0512,
-      "mom": 0.0554,
-      "composite": -1.0741,
-      "percentile": 23
-    },
-    {
-      "ticker": "QCOM",
-      "bm": 0.026,
-      "mom": 0.1227,
-      "composite": -1.0066,
-      "percentile": 25
-    },
-    {
-      "ticker": "AXP",
-      "bm": 0.1683,
-      "mom": -0.1106,
-      "composite": -1.0029,
-      "percentile": 27
-    },
-    {
-      "ticker": "GOOGL",
-      "bm": 0.1882,
-      "mom": -0.1129,
-      "composite": -0.9227,
+      "mom": 0.0784,
+      "composite": -0.8225,
       "percentile": 29
     },
     {
-      "ticker": "COST",
-      "bm": 0.0745,
-      "mom": 0.0967,
-      "composite": -0.865,
+      "ticker": "NKE",
+      "bm": 0.5157,
+      "mom": -0.3978,
+      "composite": -0.7911,
       "percentile": 31
     },
     {
-      "ticker": "ABBV",
-      "bm": -0.0089,
-      "mom": 0.2773,
-      "composite": -0.7523,
+      "ticker": "MMM",
+      "bm": 0.0415,
+      "mom": 0.1093,
+      "composite": -0.7384,
       "percentile": 33
     },
     {
-      "ticker": "WMT",
-      "bm": 0.0955,
-      "mom": 0.1114,
-      "composite": -0.7358,
+      "ticker": "ABT",
+      "bm": 0.2774,
+      "mom": -0.0941,
+      "composite": -0.5671,
       "percentile": 35
     },
     {
-      "ticker": "ABT",
-      "bm": 0.2776,
-      "mom": -0.1865,
-      "composite": -0.729,
+      "ticker": "CRM",
+      "bm": 0.2864,
+      "mom": -0.1012,
+      "composite": -0.5579,
       "percentile": 38
     },
     {
-      "ticker": "NVDA",
-      "bm": 0.0628,
-      "mom": 0.1853,
-      "composite": -0.6834,
+      "ticker": "WMT",
+      "bm": 0.1006,
+      "mom": 0.1122,
+      "composite": -0.4779,
       "percentile": 40
     },
     {
       "ticker": "AAPL",
-      "bm": 0.0217,
-      "mom": 0.2571,
-      "composite": -0.6726,
+      "bm": 0.0222,
+      "mom": 0.2261,
+      "composite": -0.3477,
       "percentile": 42
     },
     {
-      "ticker": "LLY",
-      "bm": 0.0306,
-      "mom": 0.2439,
-      "composite": -0.6687,
+      "ticker": "ABBV",
+      "bm": -0.009,
+      "mom": 0.2603,
+      "composite": -0.3406,
       "percentile": 44
     },
     {
       "ticker": "MSFT",
-      "bm": 0.1301,
-      "mom": 0.0919,
-      "composite": -0.6369,
+      "bm": 0.1399,
+      "mom": 0.1146,
+      "composite": -0.3027,
       "percentile": 46
     },
     {
-      "ticker": "CRM",
-      "bm": 0.2378,
-      "mom": 0.0121,
-      "composite": -0.3804,
+      "ticker": "COST",
+      "bm": 0.0735,
+      "mom": 0.1895,
+      "composite": -0.2797,
       "percentile": 48
     },
     {
-      "ticker": "NKE",
-      "bm": 0.4893,
-      "mom": -0.4028,
-      "composite": -0.38,
+      "ticker": "UNH",
+      "bm": 0.103,
+      "mom": 0.1866,
+      "composite": -0.1667,
       "percentile": 50
     },
     {
-      "ticker": "UNH",
-      "bm": 0.1042,
-      "mom": 0.2463,
-      "composite": -0.3441,
+      "ticker": "CSCO",
+      "bm": 0.1187,
+      "mom": 0.231,
+      "composite": 0.0788,
       "percentile": 52
     },
     {
-      "ticker": "KO",
-      "bm": 0.0901,
-      "mom": 0.2736,
-      "composite": -0.3333,
+      "ticker": "UPS",
+      "bm": 0.1798,
+      "mom": 0.1718,
+      "composite": 0.0969,
       "percentile": 54
     },
     {
       "ticker": "AMZN",
-      "bm": 0.22,
-      "mom": 0.0638,
-      "composite": -0.3216,
+      "bm": 0.223,
+      "mom": 0.1357,
+      "composite": 0.1328,
       "percentile": 56
     },
     {
-      "ticker": "UPS",
-      "bm": 0.1854,
-      "mom": 0.1219,
-      "composite": -0.3189,
+      "ticker": "LLY",
+      "bm": 0.0302,
+      "mom": 0.3452,
+      "composite": 0.1678,
       "percentile": 58
     },
     {
-      "ticker": "JNJ",
-      "bm": 0.124,
-      "mom": 0.3259,
-      "composite": -0.0498,
+      "ticker": "HON",
+      "bm": 0.3072,
+      "mom": 0.0703,
+      "composite": 0.2229,
       "percentile": 60
     },
     {
       "ticker": "TMO",
-      "bm": 0.2151,
-      "mom": 0.1954,
-      "composite": 0.0022,
+      "bm": 0.2085,
+      "mom": 0.1768,
+      "composite": 0.2378,
       "percentile": 63
     },
     {
-      "ticker": "MRK",
-      "bm": 0.1278,
-      "mom": 0.3985,
-      "composite": 0.1574,
+      "ticker": "BLK",
+      "bm": 0.3318,
+      "mom": 0.0884,
+      "composite": 0.4,
       "percentile": 65
     },
     {
-      "ticker": "HON",
-      "bm": 0.3117,
-      "mom": 0.1149,
-      "composite": 0.2092,
+      "ticker": "KO",
+      "bm": 0.0901,
+      "mom": 0.3588,
+      "composite": 0.4749,
       "percentile": 67
     },
     {
-      "ticker": "CSCO",
-      "bm": 0.1333,
-      "mom": 0.4275,
-      "composite": 0.2572,
+      "ticker": "JNJ",
+      "bm": 0.1266,
+      "mom": 0.3449,
+      "composite": 0.5726,
       "percentile": 69
     },
     {
-      "ticker": "BLK",
-      "bm": 0.321,
-      "mom": 0.1309,
-      "composite": 0.2914,
+      "ticker": "MS",
+      "bm": 0.4495,
+      "mom": 0.0432,
+      "composite": 0.7127,
       "percentile": 71
     },
     {
       "ticker": "JPM",
-      "bm": 0.4316,
-      "mom": 0.1168,
-      "composite": 0.7333,
+      "bm": 0.4468,
+      "mom": 0.0672,
+      "composite": 0.7984,
       "percentile": 73
     },
     {
-      "ticker": "MS",
-      "bm": 0.4321,
-      "mom": 0.1314,
-      "composite": 0.7736,
+      "ticker": "MRK",
+      "bm": 0.1274,
+      "mom": 0.4564,
+      "composite": 1.0269,
       "percentile": 75
     },
     {
-      "ticker": "DIS",
-      "bm": 0.5103,
-      "mom": 0.0723,
-      "composite": 0.957,
+      "ticker": "GS",
+      "bm": 0.541,
+      "mom": 0.0371,
+      "composite": 1.0739,
       "percentile": 77
     },
     {
-      "ticker": "GS",
-      "bm": 0.5214,
-      "mom": 0.1369,
-      "composite": 1.1746,
+      "ticker": "TXN",
+      "bm": 0.0769,
+      "mom": 0.5442,
+      "composite": 1.169,
       "percentile": 79
     },
     {
-      "ticker": "TXN",
-      "bm": 0.0727,
-      "mom": 0.8926,
-      "composite": 1.2152,
+      "ticker": "DIS",
+      "bm": 0.4927,
+      "mom": 0.1114,
+      "composite": 1.1706,
       "percentile": 81
     },
     {
-      "ticker": "PFE",
-      "bm": 0.5475,
-      "mom": 0.1649,
-      "composite": 1.361,
+      "ticker": "INTC",
+      "bm": 0.3914,
+      "mom": 0.2901,
+      "composite": 1.4663,
       "percentile": 83
     },
     {
       "ticker": "WFC",
-      "bm": 0.7133,
-      "mom": -0.0088,
-      "composite": 1.623,
+      "bm": 0.7361,
+      "mom": -0.06,
+      "composite": 1.503,
       "percentile": 85
     },
     {
-      "ticker": "XOM",
-      "bm": 0.4022,
-      "mom": 0.597,
-      "composite": 1.8656,
+      "ticker": "PFE",
+      "bm": 0.5431,
+      "mom": 0.1626,
+      "composite": 1.59,
       "percentile": 88
     },
     {
-      "ticker": "CVX",
-      "bm": 0.4648,
-      "mom": 0.5481,
-      "composite": 2.0082,
+      "ticker": "XOM",
+      "bm": 0.4015,
+      "mom": 0.4111,
+      "composite": 1.998,
       "percentile": 90
     },
     {
       "ticker": "COP",
-      "bm": 0.403,
-      "mom": 0.7227,
-      "composite": 2.1988,
+      "bm": 0.4092,
+      "mom": 0.4547,
+      "composite": 2.2064,
       "percentile": 92
     },
     {
-      "ticker": "BAC",
-      "bm": 0.8795,
-      "mom": -0.0349,
-      "composite": 2.2734,
+      "ticker": "CVX",
+      "bm": 0.4657,
+      "mom": 0.3985,
+      "composite": 2.2175,
       "percentile": 94
     },
     {
-      "ticker": "AMD",
-      "bm": 0.0967,
-      "mom": 1.6439,
-      "composite": 3.2898,
+      "ticker": "BAC",
+      "bm": 0.9262,
+      "mom": -0.0812,
+      "composite": 2.2178,
       "percentile": 96
     },
     {
-      "ticker": "C",
-      "bm": 1.0356,
-      "mom": 0.2269,
-      "composite": 3.6358,
+      "ticker": "AMD",
+      "bm": 0.0983,
+      "mom": 0.8724,
+      "composite": 2.5856,
       "percentile": 98
     },
     {
-      "ticker": "INTC",
-      "bm": 0.3656,
-      "mom": 1.5012,
-      "composite": 4.0793,
+      "ticker": "C",
+      "bm": 1.055,
+      "mom": 0.0989,
+      "composite": 3.4883,
       "percentile": 100
     }
   ]
