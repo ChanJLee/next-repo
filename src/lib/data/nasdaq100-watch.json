@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-10",
-  "generatedAt": "2026-12-10T10:17:07.048Z",
+  "asOf": "2026-12-11",
+  "generatedAt": "2026-12-11T11:29:17.786Z",
   "note": "信息参考，非买卖信号。纳入≈无超额收益（指数效应已被抢跑）；本卡片用于成分异动前瞻。市值排序为主因，剔除亦可能因权重/流通/资格触发。",
-  "cutoffCapB": 36.5,
+  "cutoffCapB": 35.2,
   "memberCount": 99,
   "nextReconstitution": "每年 12 月（按 11 月底市值定选）",
   "addCandidates": [
     {
       "ticker": "MRNA",
-      "capB": 101.3,
+      "capB": 96.6,
       "beatsMembers": 51,
       "name": "Moderna, Inc.",
       "sector": "Healthcare",
@@ -16,113 +16,121 @@
     },
     {
       "ticker": "ARGX",
-      "capB": 74.9,
-      "beatsMembers": 40,
+      "capB": 72,
+      "beatsMembers": 38,
       "name": "argenx SE",
       "sector": "Healthcare",
       "since": "2026-06-17"
     },
     {
       "ticker": "NTES",
-      "capB": 67.8,
-      "beatsMembers": 36,
+      "capB": 68.5,
+      "beatsMembers": 37,
       "name": "NetEase, Inc.",
       "sector": "Communication Services",
       "since": "2026-06-17"
     },
     {
       "ticker": "BIIB",
-      "capB": 44.7,
-      "beatsMembers": 16,
+      "capB": 44.6,
+      "beatsMembers": 18,
       "name": "Biogen Inc.",
       "sector": "Healthcare",
       "since": "2026-11-06"
+    },
+    {
+      "ticker": "JD",
+      "capB": 35.6,
+      "beatsMembers": 12,
+      "name": "JD.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "since": "2026-12-11"
     }
   ],
   "dropRisk": [
     {
       "ticker": "ALNY",
-      "capB": 24,
+      "capB": 23.2,
       "name": "Alnylam Pharmaceuticals, Inc.",
       "sector": "Healthcare",
       "since": "2026-07-28"
     },
     {
       "ticker": "VRSK",
-      "capB": 26.8,
+      "capB": 27.1,
       "name": "Verisk Analytics, Inc.",
       "sector": "Industrials",
       "since": "2026-06-17"
     },
     {
-      "ticker": "CPRT",
-      "capB": 28.3,
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "since": "2026-06-17"
+      "ticker": "MSTR",
+      "capB": 27.7,
+      "name": "Strategy Inc",
+      "sector": "Technology",
+      "since": "2026-11-21"
     },
     {
       "ticker": "CTSH",
-      "capB": 28.4,
+      "capB": 28,
       "name": "Cognizant Technology Solutions Corporation",
       "sector": "Technology",
       "since": "2026-06-17"
     },
     {
       "ticker": "DXCM",
-      "capB": 29,
+      "capB": 28.4,
       "name": "DexCom, Inc.",
       "sector": "Healthcare",
       "since": "2026-06-17"
     },
     {
       "ticker": "KHC",
-      "capB": 29.2,
+      "capB": 29.6,
       "name": "The Kraft Heinz Company",
       "sector": "Consumer Defensive",
       "since": "2026-06-17"
     },
     {
-      "ticker": "MSTR",
-      "capB": 30.1,
-      "name": "Strategy Inc",
-      "sector": "Technology",
-      "since": "2026-11-21"
-    },
-    {
-      "ticker": "CHTR",
-      "capB": 32.6,
-      "name": "Charter Communications, Inc.",
-      "sector": "Communication Services",
+      "ticker": "CPRT",
+      "capB": 29.6,
+      "name": "Copart, Inc.",
+      "sector": "Industrials",
       "since": "2026-06-17"
     },
     {
       "ticker": "MCHP",
-      "capB": 33.1,
+      "capB": 31.1,
       "name": "Microchip Technology Incorporated",
       "sector": "Technology",
       "since": "2026-11-06"
     },
     {
+      "ticker": "CHTR",
+      "capB": 31.3,
+      "name": "Charter Communications, Inc.",
+      "sector": "Communication Services",
+      "since": "2026-06-17"
+    },
+    {
       "ticker": "AXON",
-      "capB": 33.4,
+      "capB": 31.4,
       "name": "Axon Enterprise, Inc.",
       "sector": "Industrials",
       "since": "2026-09-24"
     },
     {
-      "ticker": "GEHC",
-      "capB": 36.4,
-      "name": "GE HealthCare Technologies Inc.",
-      "sector": "Healthcare",
-      "since": "2026-12-09"
-    },
-    {
       "ticker": "ODFL",
-      "capB": 36.5,
+      "capB": 34.8,
       "name": "Old Dominion Freight Line, Inc.",
       "sector": "Industrials",
       "since": "2026-12-05"
+    },
+    {
+      "ticker": "GEHC",
+      "capB": 35.2,
+      "name": "GE HealthCare Technologies Inc.",
+      "sector": "Healthcare",
+      "since": "2026-12-09"
     }
   ]
 }
