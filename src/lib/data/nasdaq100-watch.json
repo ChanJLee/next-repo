@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-19",
-  "generatedAt": "2026-12-19T01:08:04.939Z",
+  "asOf": "2026-12-22",
+  "generatedAt": "2026-12-22T03:13:18.667Z",
   "note": "信息参考，非买卖信号。纳入≈无超额收益（指数效应已被抢跑）；本卡片用于成分异动前瞻。市值排序为主因，剔除亦可能因权重/流通/资格触发。",
-  "cutoffCapB": 35.9,
+  "cutoffCapB": 36.3,
   "memberCount": 99,
   "nextReconstitution": "每年 12 月（按 11 月底市值定选）",
   "addCandidates": [
     {
       "ticker": "MRNA",
-      "capB": 97.4,
+      "capB": 99.4,
       "beatsMembers": 51,
       "name": "Moderna, Inc.",
       "sector": "Healthcare",
@@ -16,7 +16,7 @@
     },
     {
       "ticker": "ARGX",
-      "capB": 70.7,
+      "capB": 71.2,
       "beatsMembers": 36,
       "name": "argenx SE",
       "sector": "Healthcare",
@@ -32,7 +32,7 @@
     },
     {
       "ticker": "BIIB",
-      "capB": 44.2,
+      "capB": 44,
       "beatsMembers": 18,
       "name": "Biogen Inc.",
       "sector": "Healthcare",
@@ -40,8 +40,8 @@
     },
     {
       "ticker": "ALAB",
-      "capB": 42.1,
-      "beatsMembers": 16,
+      "capB": 39.2,
+      "beatsMembers": 14,
       "name": "Astera Labs, Inc.",
       "sector": "Technology",
       "since": "2026-12-17"
@@ -49,7 +49,7 @@
     {
       "ticker": "OKTA",
       "capB": 39.2,
-      "beatsMembers": 15,
+      "beatsMembers": 14,
       "name": "Okta, Inc.",
       "sector": "Technology",
       "since": "2026-12-15"
@@ -58,14 +58,14 @@
   "dropRisk": [
     {
       "ticker": "ALNY",
-      "capB": 23.1,
+      "capB": 23.2,
       "name": "Alnylam Pharmaceuticals, Inc.",
       "sector": "Healthcare",
       "since": "2026-07-28"
     },
     {
       "ticker": "MSTR",
-      "capB": 25.8,
+      "capB": 25.3,
       "name": "Strategy Inc",
       "sector": "Technology",
       "since": "2026-11-21"
@@ -79,52 +79,45 @@
     },
     {
       "ticker": "CTSH",
-      "capB": 26.7,
+      "capB": 26.9,
       "name": "Cognizant Technology Solutions Corporation",
       "sector": "Technology",
       "since": "2026-06-17"
     },
     {
       "ticker": "KHC",
-      "capB": 27.8,
+      "capB": 27.9,
       "name": "The Kraft Heinz Company",
       "sector": "Consumer Defensive",
       "since": "2026-06-17"
     },
     {
       "ticker": "CPRT",
-      "capB": 28.2,
+      "capB": 29.2,
       "name": "Copart, Inc.",
       "sector": "Industrials",
       "since": "2026-06-17"
     },
     {
       "ticker": "DXCM",
-      "capB": 29.5,
+      "capB": 29.9,
       "name": "DexCom, Inc.",
       "sector": "Healthcare",
       "since": "2026-06-17"
     },
     {
       "ticker": "CHTR",
-      "capB": 32.9,
+      "capB": 31.3,
       "name": "Charter Communications, Inc.",
       "sector": "Communication Services",
       "since": "2026-06-17"
     },
     {
       "ticker": "ODFL",
-      "capB": 34.8,
+      "capB": 34.9,
       "name": "Old Dominion Freight Line, Inc.",
       "sector": "Industrials",
       "since": "2026-12-05"
-    },
-    {
-      "ticker": "MCHP",
-      "capB": 35.1,
-      "name": "Microchip Technology Incorporated",
-      "sector": "Technology",
-      "since": "2026-11-06"
     },
     {
       "ticker": "GEHC",
@@ -134,8 +127,15 @@
       "since": "2026-12-09"
     },
     {
+      "ticker": "MCHP",
+      "capB": 35.3,
+      "name": "Microchip Technology Incorporated",
+      "sector": "Technology",
+      "since": "2026-11-06"
+    },
+    {
       "ticker": "AXON",
-      "capB": 35.9,
+      "capB": 36.3,
       "name": "Axon Enterprise, Inc.",
       "sector": "Industrials",
       "since": "2026-09-24"
