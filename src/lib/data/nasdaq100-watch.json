@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-24",
-  "generatedAt": "2026-12-24T02:21:40.554Z",
+  "asOf": "2026-12-25",
+  "generatedAt": "2026-12-25T02:21:12.691Z",
   "note": "信息参考，非买卖信号。纳入≈无超额收益（指数效应已被抢跑）；本卡片用于成分异动前瞻。市值排序为主因，剔除亦可能因权重/流通/资格触发。",
-  "cutoffCapB": 36.4,
+  "cutoffCapB": 36.6,
   "memberCount": 99,
   "nextReconstitution": "每年 12 月（按 11 月底市值定选）",
   "addCandidates": [
     {
       "ticker": "MRNA",
-      "capB": 102,
+      "capB": 101.5,
       "beatsMembers": 52,
       "name": "Moderna, Inc.",
       "sector": "Healthcare",
@@ -16,7 +16,7 @@
     },
     {
       "ticker": "ARGX",
-      "capB": 72.6,
+      "capB": 72.8,
       "beatsMembers": 38,
       "name": "argenx SE",
       "sector": "Healthcare",
@@ -24,39 +24,31 @@
     },
     {
       "ticker": "NTES",
-      "capB": 70.9,
-      "beatsMembers": 37,
+      "capB": 72,
+      "beatsMembers": 38,
       "name": "NetEase, Inc.",
       "sector": "Communication Services",
       "since": "2026-06-17"
     },
     {
       "ticker": "BIIB",
-      "capB": 44.4,
-      "beatsMembers": 18,
+      "capB": 45,
+      "beatsMembers": 19,
       "name": "Biogen Inc.",
       "sector": "Healthcare",
       "since": "2026-11-06"
     },
     {
       "ticker": "OKTA",
-      "capB": 40.4,
+      "capB": 40.3,
       "beatsMembers": 16,
       "name": "Okta, Inc.",
       "sector": "Technology",
       "since": "2026-12-15"
     },
     {
-      "ticker": "ALAB",
-      "capB": 37,
-      "beatsMembers": 12,
-      "name": "Astera Labs, Inc.",
-      "sector": "Technology",
-      "since": "2026-12-17"
-    },
-    {
       "ticker": "JD",
-      "capB": 36.4,
+      "capB": 36.9,
       "beatsMembers": 12,
       "name": "JD.com, Inc.",
       "sector": "Consumer Cyclical",
@@ -66,84 +58,84 @@
   "dropRisk": [
     {
       "ticker": "ALNY",
-      "capB": 23.1,
+      "capB": 23,
       "name": "Alnylam Pharmaceuticals, Inc.",
       "sector": "Healthcare",
       "since": "2026-07-28"
     },
     {
       "ticker": "CTSH",
-      "capB": 26.7,
+      "capB": 27.1,
       "name": "Cognizant Technology Solutions Corporation",
       "sector": "Technology",
       "since": "2026-06-17"
     },
     {
-      "ticker": "MSTR",
-      "capB": 26.8,
-      "name": "Strategy Inc",
-      "sector": "Technology",
-      "since": "2026-11-21"
-    },
-    {
       "ticker": "VRSK",
-      "capB": 27.3,
+      "capB": 27.6,
       "name": "Verisk Analytics, Inc.",
       "sector": "Industrials",
       "since": "2026-06-17"
     },
     {
+      "ticker": "MSTR",
+      "capB": 28.7,
+      "name": "Strategy Inc",
+      "sector": "Technology",
+      "since": "2026-11-21"
+    },
+    {
       "ticker": "KHC",
-      "capB": 28.3,
+      "capB": 29.1,
       "name": "The Kraft Heinz Company",
       "sector": "Consumer Defensive",
       "since": "2026-06-17"
     },
     {
       "ticker": "CPRT",
-      "capB": 29.5,
+      "capB": 29.8,
       "name": "Copart, Inc.",
       "sector": "Industrials",
       "since": "2026-06-17"
     },
     {
       "ticker": "DXCM",
-      "capB": 30,
+      "capB": 30.4,
       "name": "DexCom, Inc.",
       "sector": "Healthcare",
       "since": "2026-06-17"
     },
     {
       "ticker": "CHTR",
-      "capB": 32.1,
+      "capB": 33,
       "name": "Charter Communications, Inc.",
       "sector": "Communication Services",
       "since": "2026-06-17"
     },
     {
-      "ticker": "AXON",
-      "capB": 34.5,
-      "name": "Axon Enterprise, Inc.",
-      "sector": "Industrials",
-      "since": "2026-09-24"
-    },
-    {
       "ticker": "ODFL",
-      "capB": 35.4,
+      "capB": 35.5,
       "name": "Old Dominion Freight Line, Inc.",
       "sector": "Industrials",
       "since": "2026-12-05"
     },
     {
+      "ticker": "AXON",
+      "capB": 35.9,
+      "name": "Axon Enterprise, Inc.",
+      "sector": "Industrials",
+      "since": "2026-09-24"
+    },
+    {
       "ticker": "GEHC",
-      "capB": 35.7,
+      "capB": 36,
       "name": "GE HealthCare Technologies Inc.",
       "sector": "Healthcare",
       "since": "2026-12-09"
     },
     {
       "ticker": "MCHP",
-      "capB": 36.4,
+      "capB": 36.6,
       "name": "Microchip Technology Incorporated",
       "sector": "Technology",
       "since": "2026-11-06"
