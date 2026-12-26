@@ -4,14 +4,14 @@
     {
       "ticker": "MSFT",
       "name": "微软 Microsoft",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "manualFields": [
         "consensusGrowthPct",
         "fcfBaseB"
       ],
       "price": 466.63,
       "marketCapB": 3465,
-      "forwardEps": 24.2,
+      "forwardEps": 24.23,
       "hist5yForwardPe": 30,
       "consensusGrowthPct": 13.4,
       "fcfBaseB": 70,
@@ -23,7 +23,7 @@
     {
       "ticker": "GOOGL",
       "name": "谷歌 Alphabet",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "manualFields": [
         "consensusGrowthPct",
         "fcfBaseB"
@@ -42,7 +42,7 @@
     {
       "ticker": "AAPL",
       "name": "苹果 Apple",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "price": 345.67,
       "marketCapB": 5023,
       "forwardEps": 10.57,
@@ -57,7 +57,7 @@
     {
       "ticker": "AMZN",
       "name": "亚马逊 Amazon",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "price": 274.21,
       "marketCapB": 2965,
       "forwardEps": 10.93,
@@ -72,7 +72,7 @@
     {
       "ticker": "NVDA",
       "name": "英伟达 Nvidia",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "price": 141.83,
       "marketCapB": 3404,
       "forwardEps": 16.64,
@@ -87,7 +87,7 @@
     {
       "ticker": "META",
       "name": "Meta",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "price": 736.89,
       "marketCapB": 1884,
       "forwardEps": 35.56,
@@ -102,7 +102,7 @@
     {
       "ticker": "TSLA",
       "name": "特斯拉 Tesla",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "price": 393.52,
       "marketCapB": 1555,
       "forwardEps": 2.16,
